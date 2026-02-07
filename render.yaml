@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: rest-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /signup
